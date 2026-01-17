@@ -1,0 +1,142 @@
+
+:root{
+
+/*  ## Colors  */
+
+--Blue500: hsl(215, 51%, 70%);
+--Cyan400: hsl(178, 100%, 50%);
+
+--Blue950mainBG: hsl(217, 54%, 11%);
+--Blue900cardBG: hsl(216, 50%, 16%);
+--Blue800line: hsl(215, 32%, 27%);
+--White: hsl(0, 0%, 100%);
+
+}
+
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+
+}
+
+
+body{
+background-color:var(--Blue950mainBG) ;
+font-family: "Outfit", sans-serif;
+font-optical-sizing: auto;
+font-weight: 700, 400, 500;
+font-style: normal;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+
+
+}
+
+.container{
+    display: flex;
+    justify-content:flex-start ;
+    align-items: center;
+    flex-direction: column;
+    gap:10px ;
+    background-color: var(--Blue900cardBG);
+    border-radius: 15px;
+    max-width: 300px;
+    padding: 20px;
+}
+
+.img-box{
+    max-width: 250px;
+    height: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.img-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+}
+.content{
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 250px;
+    height: auto;
+}
+
+.content h2{
+    color: var(--White);
+    text-transform: capitalize;
+}
+
+.content .detals{
+    color:var(--Blue500);
+    font-size: 15px;
+}
+
+.content .score{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.score .ethereum{
+    color: var(--Cyan400);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.score .clock{
+    color: var(--Blue500);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+hr{
+    color: var(--Blue800line);
+}
+
+
+.div-avatar{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    margin: 10px ;
+}
+
+.image-avatar{
+max-width: 40px;
+height: 40px;
+border: 1px solid var(--White);
+border-radius: 50%;
+overflow: hidden;
+
+}
+
+.image-avatar img{
+    width: 100%;
+    height: 100%;
+}
+
+.div-avatar p{
+    color: var(--Blue500);
+    width: 100%;
+
+}
+
+.div-avatar span{
+    color: var(--White);
+    text-transform: capitalize;
+}
